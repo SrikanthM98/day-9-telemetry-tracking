@@ -1,0 +1,11 @@
+[
+  {"status": "FAILED", "error": "Error code: 402 - Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits", "latency_seconds": 0.983, "input_tokens": 0, "output_tokens": 0, "total_tokens": 0},
+  {"status": "SUCCESS", "latency_seconds": 3.116, "input_tokens": 18, "output_tokens": 420, "total_tokens": 438},
+  {"status": "SUCCESS", "latency_seconds": 14.284, "input_tokens": 12, "output_tokens": 400, "total_tokens": 412},
+  {"status": "EMPTY_RESPONSE", "latency_seconds": 4.02, "input_tokens": 26, "output_tokens": 400, "total_tokens": 426, "finish_reason": "length"},
+  {"status": "SUCCESS", "latency_seconds": 3.771, "input_tokens": 20, "output_tokens": 400, "total_tokens": 420, "finish_reason": "length"},
+  {"status": "EMPTY_RESPONSE", "latency_seconds": 4.558, "input_tokens": 26, "output_tokens": 400, "total_tokens": 426, "finish_reason": "length"},
+  {"status": "EMPTY_RESPONSE", "latency_seconds": 12.044, "input_tokens": 12, "output_tokens": 400, "total_tokens": 412},
+  {"status": "EMPTY_RESPONSE", "latency_seconds": 3.273, "input_tokens": 18, "output_tokens": 415, "total_tokens": 433}
+]
+{"status": "EMPTY_RESPONSE", "latency_seconds": 4.219, "input_tokens": 26, "output_tokens": 400, "total_tokens": 426}
